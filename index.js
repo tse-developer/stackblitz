@@ -1,4 +1,3 @@
-// sync test – safe to delete
 // Import stylesheets
 import './style.css';
 
